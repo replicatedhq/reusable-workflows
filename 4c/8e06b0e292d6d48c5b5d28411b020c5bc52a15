@@ -1,0 +1,19 @@
+.github/workflows/notify-release.yml
+  s_afc6fd27d4979c::t_a8fc5d81d44384 92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4c8e06b0e292d6d48c5b5d28411b020c5bc52a15",
+  "prompts": {},
+  "sessions": {
+    "s_afc6fd27d4979c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a921-ae28-7621-8bb3-7c73623f81ae",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Mikhail Swift <mikhail@replicated.com>"
+    }
+  }
+}
