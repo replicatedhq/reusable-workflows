@@ -89,7 +89,7 @@ jobs:
           webhook-type: incoming-webhook
           payload: |
             {
-              "text": "<!here> releasing ${{ steps.repo.outputs.name }} ${{ inputs.tag }} ${{ steps.compare.outputs.url }}",
+              "text": "releasing ${{ steps.repo.outputs.name }} ${{ inputs.tag }} ${{ steps.compare.outputs.url }}",
               "username": "${{ github.actor }}",
               "icon_url": "https://github.com/${{ github.actor }}.png?size=32"
             }
